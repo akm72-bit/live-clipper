@@ -1,0 +1,7 @@
+clips/
+__pycache__/
+.venv/
+*.ts
+*.mp4
+config.bat
+node_modules
